@@ -383,7 +383,7 @@ mod tests {
                 .collect();
             let outcome = match_field(
                 &stars,
-                &empty_image(1024, 1024),
+                SIZE,
                 &catalog,
                 &crate::sky_scene::hint(),
                 crate::sky_scene::SCALE_ARCSEC,
